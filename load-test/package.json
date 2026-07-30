@@ -1,0 +1,31 @@
+{
+  "name": "mcp-server-load-test",
+  "version": "1.0.0",
+  "description": "Vegeta-based load test for mock MCP server with Auth0 authentication",
+  "main": "dist/load-test.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/load-test.js",
+    "load-test": "npm run build && npm start",
+    "dev": "tsx load-test.ts",
+    "clean": "rm -rf dist/*.js dist/*.js.map"
+  },
+  "keywords": [
+    "vegeta",
+    "load-test",
+    "mcp",
+    "auth0",
+    "performance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
